@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Imagem de demonstração — Ambiente">
+<defs>
+<radialGradient id="g" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="hsl(220 18% 20%)"/><stop offset=".55" stop-color="#121214"/><stop offset="1" stop-color="#070708"/></radialGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#c9a45c" stop-opacity="0"/><stop offset=".5" stop-color="#e6c987"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></linearGradient>
+<pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v28" stroke="#ffffff" stroke-opacity=".025" stroke-width="10"/></pattern>
+</defs>
+<rect width="800" height="1000" fill="url(#g)"/><rect width="800" height="1000" fill="url(#p)"/>
+<circle cx="400" cy="430" r="190" fill="none" stroke="#c9a45c" stroke-opacity=".25"/>
+<circle cx="400" cy="430" r="230" fill="none" stroke="#c9a45c" stroke-opacity=".1"/>
+<g transform="translate(400 430) scale(1.6)"><g fill="none" stroke="#c9a45c" stroke-width="3" stroke-linejoin="round"><rect x="-50" y="-90" width="100" height="90" rx="14"/><path d="M-70 0 h140 v26 h-140 z M0 26 v50 M-46 80 h92"/></g></g>
+<rect x="250" y="760" width="300" height="1.5" fill="url(#l)"/>
+<text x="400" y="820" text-anchor="middle" font-family="Georgia,serif" font-size="40" fill="#f4f1ea" letter-spacing="2">Ambiente</text>
+<text x="400" y="870" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#c9a45c" letter-spacing="8">IMAGEM DE DEMONSTRAÇÃO</text>
+</svg>
