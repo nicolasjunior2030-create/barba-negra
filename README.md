@@ -104,7 +104,7 @@ public/demo/               # imagens provisórias de demonstração
 
    **Opção B — pelo navegador**: em **SQL Editor**, execute na ordem o conteúdo de
    `supabase/migrations/20261202000001_schema.sql`, `…0002_functions.sql`,
-   `…0003_security.sql` e, por fim, `supabase/seed.sql`.
+   `…0003_security.sql`, `…0004_extension_schema.sql` e, por fim, `supabase/seed.sql`.
 
    > Não execute `supabase/demo.sql` em produção — ele contém dados fictícios de teste.
 
